@@ -1,5 +1,5 @@
 {
-  "name": "@redact-code/files-server",
+  "name": "@redact-code/server",
   "version": "0.0.1",
   "type": "module",
   "scripts": {
